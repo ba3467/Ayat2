@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>آيات دفع الله - مبرمجة IT</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      direction: rtl;
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      background-color: #fffbea;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(to right, #f6e58d, #f9ca24);
+      color: #4a3900;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+    header p {
+      font-size: 20px;
+      margin-top: 10px;
+    }
+    nav {
+      background-color: #ffeaa7;
+      text-align: center;
+      padding: 12px;
+    }
+    nav a {
+      color: #d35400;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    section {
+      padding: 30px 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 25px;
+      margin-bottom: 30px;
+    }
+    .card:hover {
+      transform: scale(1.01);
+      transition: 0.3s ease;
+    }
+    input, button {
+      padding: 10px;
+      margin: 8px 0;
+      width: 100%;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    button {
+      background-color: #f9ca24;
+      color: #4a3900;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #f6b93b;
+    }
+    footer {
+      background-color: #f6e58d;
+      color: #4a3900;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+    img.profile {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid white;
+      margin-top: -70px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      background-color: #eee;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>آيات دفع الله</h1>
+  <p>مبرمجة ومتخصصة في تكنولوجيا المعلومات</p>
+</header>
+
+<img src="IMGA.jpg" class="profile" alt="صورة آيات دفع الله">
+
+<nav>
+  <a href="#home">الرئيسية</a>
+  <a href="#about">السيرة الذاتية</a>
+  <a href="#skills">المهارات</a>
+  <a href="#calculator">حاسبة</a>
+  <a href="#contact">تواصل</a>
+</nav>
+
+<section id="home">
+  <div class="card">
+    <h2>مرحباً بك</h2>
+    <p>مرحباً بك في الموقع الرسمي لـ <strong>آيات دفع الله</strong>، حيث أشاركك خبراتي ومهاراتي في مجال تقنية المعلومات والبرمجة الحديثة.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="card">
+    <h2>السيرة الذاتية</h2>
+    <p>أنا <strong>آيات دفع الله</strong>، خريجة <strong>جامعة الجزيرة</strong>، تخصص <strong>تكنولوجيا المعلومات (IT)</strong>، أصبحت مبرمجة محترفة، وحصلت على العديد من الشهادات التقنية في البرمجة وتطوير المواقع والتطبيقات.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="card">
+    <h2>مهارات وخبرات</h2>
+    <ul>
+      <li>تطوير مواقع باستخدام HTML, CSS, JavaScript</li>
+      <li>تصميم واجهات المستخدم وتجربة المستخدم UI/UX</li>
+      <li>تحليل نظم وبرمجة باستخدام Python و PHP</li>
+      <li>قواعد بيانات MySQL و Firebase</li>
+      <li>مشاركة في مشاريع تدريبية وشهادات في أمن المعلومات</li>
+    </ul>
+  </div>
+</section>
+
+<section id="calculator">
+  <div class="card">
+    <h2>حاسبة المعادلات الهندسية</h2>
+
+    <h3>مساحة نصف الدائرة</h3>
+    <input type="number" id="radius1" placeholder="نصف القطر">
+    <button onclick="calcHalfCircle()">احسب</button>
+    <p id="result1"></p>
+
+    <h3>قطر الدائرة</h3>
+    <input type="number" id="radius2" placeholder="نصف القطر">
+    <button onclick="calcDiameter()">احسب</button>
+    <p id="result2"></p>
+
+    <h3>حجم الأسطوانة</h3>
+    <input type="number" id="radius3" placeholder="نصف القطر">
+    <input type="number" id="height3" placeholder="الارتفاع">
+    <button onclick="calcCylinder()">احسب</button>
+    <p id="result3"></p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="card">
+    <h2>تواصل معي</h2>
+    <p>يمكنك التواصل معي عبر البريد: <strong>ayat.dev@example.com</strong></p>
+    <p>أو من خلال LinkedIn وGitHub لمتابعة أعمالي ومشاريعي التقنية.</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 آيات دفع الله. جميع الحقوق محفوظة.</p>
+</footer>
+
+<script>
+  function calcHalfCircle() {
+    let r = parseFloat(document.getElementById("radius1").value);
+    let area = (Math.PI * r * r) / 2;
+    document.getElementById("result1").innerText = "المساحة = " + area.toFixed(2);
+  }
+
+  function calcDiameter() {
+    let r = parseFloat(document.getElementById("radius2").value);
+    let d = 2 * r;
+    document.getElementById("result2").innerText = "القطر = " + d.toFixed(2);
+  }
+
+  function calcCylinder() {
+    let r = parseFloat(document.getElementById("radius3").value);
+    let h = parseFloat(document.getElementById("height3").value);
+    let volume = Math.PI * r * r * h;
+    document.getElementById("result3").innerText = "الحجم = " + volume.toFixed(2);
+  }
+</script>
+
+</body>
+</html>
